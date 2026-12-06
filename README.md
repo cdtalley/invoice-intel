@@ -116,7 +116,7 @@ python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 
 make test    # pytest
-make eval    # regenerate docs/results.json and docs/results.md (about a minute)
+make eval    # regenerate docs/results.json and docs/results.md (a few minutes, includes the seed sweep)
 ```
 
 Generate a synthetic accounts-payable folder and scan it:

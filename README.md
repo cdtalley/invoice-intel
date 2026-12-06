@@ -1,5 +1,7 @@
 # invoice-intel
 
+**[Live demo: https://invoice-intel-five.vercel.app](https://invoice-intel-five.vercel.app)** (results from this repo's committed synthetic-data run)
+
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 

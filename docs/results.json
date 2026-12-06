@@ -1,0 +1,222 @@
+{
+  "seed": 42,
+  "documents": 498,
+  "invoices": 184,
+  "extraction": {
+    "fields": {
+      "date": {
+        "correct": 498,
+        "total": 498,
+        "accuracy": 1.0
+      },
+      "doc_type": {
+        "correct": 498,
+        "total": 498,
+        "accuracy": 1.0
+      },
+      "line.amount": {
+        "correct": 1813,
+        "total": 1813,
+        "accuracy": 1.0
+      },
+      "line.qty": {
+        "correct": 2712,
+        "total": 2712,
+        "accuracy": 1.0
+      },
+      "line.sku": {
+        "correct": 2712,
+        "total": 2712,
+        "accuracy": 1.0
+      },
+      "line.unit_price": {
+        "correct": 1813,
+        "total": 1813,
+        "accuracy": 1.0
+      },
+      "line_count": {
+        "correct": 498,
+        "total": 498,
+        "accuracy": 1.0
+      },
+      "number": {
+        "correct": 498,
+        "total": 498,
+        "accuracy": 1.0
+      },
+      "po_number": {
+        "correct": 498,
+        "total": 498,
+        "accuracy": 1.0
+      },
+      "total": {
+        "correct": 184,
+        "total": 184,
+        "accuracy": 1.0
+      },
+      "vendor": {
+        "correct": 498,
+        "total": 498,
+        "accuracy": 1.0
+      }
+    },
+    "overall": 1.0,
+    "n_checks": 12222
+  },
+  "detection": {
+    "per_type": {
+      "duplicate": {
+        "injected": 12,
+        "flagged": 12,
+        "true_positives": 12,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "dollars_injected": 46554.39,
+        "dollars_flagged": 46554.39,
+        "dollars_flagged_on_true_issues": 46554.39,
+        "dollars_true_issues_by_label": 46554.39
+      },
+      "missing_po": {
+        "injected": 10,
+        "flagged": 10,
+        "true_positives": 10,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "dollars_injected": 4936.9,
+        "dollars_flagged": 4936.9,
+        "dollars_flagged_on_true_issues": 4936.9,
+        "dollars_true_issues_by_label": 4936.9
+      },
+      "price_overbilling": {
+        "injected": 14,
+        "flagged": 14,
+        "true_positives": 14,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "dollars_injected": 1233.64,
+        "dollars_flagged": 1233.64,
+        "dollars_flagged_on_true_issues": 1233.64,
+        "dollars_true_issues_by_label": 1233.64
+      },
+      "qty_mismatch": {
+        "injected": 12,
+        "flagged": 12,
+        "true_positives": 12,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "dollars_injected": 5136.25,
+        "dollars_flagged": 5136.25,
+        "dollars_flagged_on_true_issues": 5136.25,
+        "dollars_true_issues_by_label": 5136.25
+      }
+    },
+    "overall_precision": 1.0,
+    "overall_recall": 1.0,
+    "duplicates_pointing_at_correct_original": {
+      "correct": 12,
+      "total": 12
+    },
+    "false_positive_keys": [],
+    "false_negative_keys": []
+  },
+  "dollars": {
+    "injected": 57861.18,
+    "flagged": 57861.18,
+    "flagged_on_true_issues": 57861.18,
+    "flagged_on_false_positives": 0.0
+  },
+  "ablations": {
+    "duplicates": {
+      "full_pipeline": {
+        "flagged": 12,
+        "true_positives": 12,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "exact_vendor_and_invoice_number": {
+        "flagged": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 12,
+        "precision": null,
+        "recall": 0.0
+      },
+      "same_vendor_and_total": {
+        "flagged": 27,
+        "true_positives": 12,
+        "false_positives": 15,
+        "false_negatives": 0,
+        "precision": 0.4444444444444444,
+        "recall": 1.0
+      },
+      "fuzzy_without_receipt_check": {
+        "flagged": 21,
+        "true_positives": 12,
+        "false_positives": 9,
+        "false_negatives": 0,
+        "precision": 0.5714285714285714,
+        "recall": 1.0
+      }
+    },
+    "price_overbilling": {
+      "with_tolerance": {
+        "flagged": 14,
+        "true_positives": 14,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "zero_tolerance": {
+        "flagged": 24,
+        "true_positives": 14,
+        "false_positives": 10,
+        "false_negatives": 0,
+        "precision": 0.5833333333333334,
+        "recall": 1.0
+      }
+    }
+  },
+  "citations": {
+    "flags": 53,
+    "citations": 132,
+    "all_verified_against_page_text": true,
+    "flags_with_citation": 53
+  },
+  "seed_sweep": [
+    {
+      "seed": 1,
+      "extraction_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "dollars_injected": 106978.02,
+      "dollars_flagged_on_true_issues": 106978.02
+    },
+    {
+      "seed": 2,
+      "extraction_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "dollars_injected": 50860.57,
+      "dollars_flagged_on_true_issues": 50860.57
+    },
+    {
+      "seed": 3,
+      "extraction_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "dollars_injected": 67100.12,
+      "dollars_flagged_on_true_issues": 67100.12
+    }
+  ]
+}

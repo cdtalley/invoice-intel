@@ -1,0 +1,302 @@
+{
+  "documents": 54,
+  "invoices": 21,
+  "flags": [
+    {
+      "type": "missing_po",
+      "invoice": "invoices/invoice_0009.pdf",
+      "invoice_number": "INV-12820",
+      "vendor": "Redwood Janitorial Supply",
+      "dollars": 159.4,
+      "detail": "no purchase order to match: invoice cites PO-96773, which is not in the PO set",
+      "citations": [
+        {
+          "document": "invoices/invoice_0009.pdf",
+          "page": 1,
+          "start": 81,
+          "end": 100,
+          "text": "PO Number: PO-96773",
+          "role": "PO reference"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "price_overbilling",
+      "invoice": "invoices/invoice_0011.pdf",
+      "invoice_number": "INV-10941",
+      "vendor": "Cobalt Logistics Services",
+      "dollars": 642.6,
+      "detail": "LOG-1148: billed $75.61 vs PO $64.90 (+16.5%) on 60 unit(s)",
+      "citations": [
+        {
+          "document": "invoices/invoice_0011.pdf",
+          "page": 1,
+          "start": 235,
+          "end": 292,
+          "text": "LOG-1148 Thermal label roll 4in x 6in 60 $75.61 $4,536.60",
+          "role": "invoice line"
+        },
+        {
+          "document": "purchase_orders/po_0009.pdf",
+          "page": 1,
+          "start": 214,
+          "end": 271,
+          "text": "LOG-1148 Thermal label roll 4in x 6in 60 $64.90 $3,894.00",
+          "role": "PO line"
+        }
+      ],
+      "related": [
+        "purchase_orders/po_0009.pdf"
+      ]
+    },
+    {
+      "type": "price_overbilling",
+      "invoice": "invoices/invoice_0011.pdf",
+      "invoice_number": "INV-10941",
+      "vendor": "Cobalt Logistics Services",
+      "dollars": 34.2,
+      "detail": "LOG-1209: billed $6.42 vs PO $5.85 (+9.7%) on 60 unit(s)",
+      "citations": [
+        {
+          "document": "invoices/invoice_0011.pdf",
+          "page": 1,
+          "start": 189,
+          "end": 234,
+          "text": "LOG-1209 Safety vest class 2 60 $6.42 $385.20",
+          "role": "invoice line"
+        },
+        {
+          "document": "purchase_orders/po_0009.pdf",
+          "page": 1,
+          "start": 168,
+          "end": 213,
+          "text": "LOG-1209 Safety vest class 2 60 $5.85 $351.00",
+          "role": "PO line"
+        }
+      ],
+      "related": [
+        "purchase_orders/po_0009.pdf"
+      ]
+    },
+    {
+      "type": "missing_po",
+      "invoice": "invoices/invoice_0015.pdf",
+      "invoice_number": "INV-12829",
+      "vendor": "Redwood Janitorial Supply",
+      "dollars": 29.25,
+      "detail": "no purchase order to match: invoice has no PO number",
+      "citations": [
+        {
+          "document": "invoices/invoice_0015.pdf",
+          "page": 1,
+          "start": 81,
+          "end": 95,
+          "text": "PO Number: N/A",
+          "role": "PO reference"
+        }
+      ],
+      "related": []
+    },
+    {
+      "type": "price_overbilling",
+      "invoice": "invoices/invoice_0016.pdf",
+      "invoice_number": "11257-HYD",
+      "vendor": "Summit Hydraulic Parts Corp.",
+      "dollars": 11.0,
+      "detail": "HYD-1097: billed $10.60 vs PO $9.50 (+11.6%) on 10 unit(s)",
+      "citations": [
+        {
+          "document": "invoices/invoice_0016.pdf",
+          "page": 1,
+          "start": 174,
+          "end": 227,
+          "text": "HYD-1097 Washer flat M10 (box of 500) 10.60 10 106.00",
+          "role": "invoice line"
+        },
+        {
+          "document": "purchase_orders/po_0004.pdf",
+          "page": 1,
+          "start": 171,
+          "end": 224,
+          "text": "HYD-1097 Washer flat M10 (box of 500) 10 $9.50 $95.00",
+          "role": "PO line"
+        }
+      ],
+      "related": [
+        "purchase_orders/po_0004.pdf"
+      ]
+    },
+    {
+      "type": "duplicate",
+      "invoice": "invoices/invoice_0017.pdf",
+      "invoice_number": "RINV-12804",
+      "vendor": "Redwood Janitorial Supply",
+      "dollars": 3852.0,
+      "detail": "RINV-12804 looks like a re-send of INV-12804 (match score 0.93): same vendor, same total $3,852.00, overlapping line items",
+      "citations": [
+        {
+          "document": "invoices/invoice_0017.pdf",
+          "page": 1,
+          "start": 34,
+          "end": 56,
+          "text": "Invoice No: RINV-12804",
+          "role": "suspected duplicate number"
+        },
+        {
+          "document": "invoices/invoice_0017.pdf",
+          "page": 1,
+          "start": 436,
+          "end": 455,
+          "text": "Total Due $3,852.00",
+          "role": "suspected duplicate total"
+        },
+        {
+          "document": "invoices/invoice_0002.pdf",
+          "page": 1,
+          "start": 34,
+          "end": 55,
+          "text": "Invoice No: INV-12804",
+          "role": "original number"
+        },
+        {
+          "document": "invoices/invoice_0002.pdf",
+          "page": 1,
+          "start": 435,
+          "end": 454,
+          "text": "Total Due $3,852.00",
+          "role": "original total"
+        }
+      ],
+      "related": [
+        "invoices/invoice_0002.pdf"
+      ]
+    },
+    {
+      "type": "duplicate",
+      "invoice": "invoices/invoice_0018.pdf",
+      "invoice_number": "13121-LUB",
+      "vendor": "Meridian Lubricants Ltd.",
+      "dollars": 2756.59,
+      "detail": "13121-LUB looks like a re-send of 13112-LUB (match score 0.93): same vendor, same total $2,756.59, overlapping line items",
+      "citations": [
+        {
+          "document": "invoices/invoice_0018.pdf",
+          "page": 1,
+          "start": 45,
+          "end": 64,
+          "text": "Bill No.: 13121-LUB",
+          "role": "suspected duplicate number"
+        },
+        {
+          "document": "invoices/invoice_0018.pdf",
+          "page": 1,
+          "start": 353,
+          "end": 379,
+          "text": "Total Payable USD 2,756.59",
+          "role": "suspected duplicate total"
+        },
+        {
+          "document": "invoices/invoice_0021.pdf",
+          "page": 1,
+          "start": 45,
+          "end": 64,
+          "text": "Bill No.: 13112-LUB",
+          "role": "original number"
+        },
+        {
+          "document": "invoices/invoice_0021.pdf",
+          "page": 1,
+          "start": 353,
+          "end": 379,
+          "text": "Total Payable USD 2,756.59",
+          "role": "original total"
+        }
+      ],
+      "related": [
+        "invoices/invoice_0021.pdf"
+      ]
+    },
+    {
+      "type": "qty_mismatch",
+      "invoice": "invoices/invoice_0019.pdf",
+      "invoice_number": "13115-LUB",
+      "vendor": "Meridian Lubricants Ltd.",
+      "dollars": 1071.0,
+      "detail": "LUB-1138: billed 40 to date on PO-20030 (this invoice 40, before it 0), received 31; 9 unit(s) over",
+      "citations": [
+        {
+          "document": "invoices/invoice_0019.pdf",
+          "page": 1,
+          "start": 170,
+          "end": 218,
+          "text": "LUB-1138 Copy paper 20lb case 119.00 40 4,760.00",
+          "role": "invoice line"
+        },
+        {
+          "document": "purchase_orders/po_0011.pdf",
+          "page": 1,
+          "start": 167,
+          "end": 217,
+          "text": "LUB-1138 Copy paper 20lb case 40 $119.00 $4,760.00",
+          "role": "PO line"
+        },
+        {
+          "document": "receipts/receipt_0002.pdf",
+          "page": 1,
+          "start": 144,
+          "end": 176,
+          "text": "LUB-1138 Copy paper 20lb case 31",
+          "role": "receipt line"
+        }
+      ],
+      "related": [
+        "purchase_orders/po_0011.pdf"
+      ]
+    },
+    {
+      "type": "qty_mismatch",
+      "invoice": "invoices/invoice_0020.pdf",
+      "invoice_number": "11258-HYD",
+      "vendor": "Summit Hydraulic Parts Corp.",
+      "dollars": 519.2,
+      "detail": "HYD-1124: billed 28 to date on PO-20065 (this invoice 28, before it 0), received 20; 8 unit(s) over",
+      "citations": [
+        {
+          "document": "invoices/invoice_0020.pdf",
+          "page": 1,
+          "start": 221,
+          "end": 268,
+          "text": "HYD-1124 Copy paper 20lb case 64.90 28 1,817.20",
+          "role": "invoice line"
+        },
+        {
+          "document": "purchase_orders/po_0012.pdf",
+          "page": 1,
+          "start": 220,
+          "end": 269,
+          "text": "HYD-1124 Copy paper 20lb case 20 $64.90 $1,298.00",
+          "role": "PO line"
+        },
+        {
+          "document": "receipts/receipt_0001.pdf",
+          "page": 1,
+          "start": 182,
+          "end": 214,
+          "text": "HYD-1124 Copy paper 20lb case 20",
+          "role": "receipt line"
+        }
+      ],
+      "related": [
+        "purchase_orders/po_0012.pdf"
+      ]
+    }
+  ],
+  "dollars_by_type": {
+    "duplicate": 6608.59,
+    "missing_po": 188.65,
+    "price_overbilling": 687.8,
+    "qty_mismatch": 1590.2
+  },
+  "dollars_flagged": 9075.24
+}

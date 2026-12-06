@@ -1,0 +1,1565 @@
+{
+  "config": {
+    "seed": 11,
+    "n_pos": 14,
+    "n_overbilled": 2,
+    "n_qty_mismatch": 2,
+    "n_duplicates": 2,
+    "n_missing_po": 2,
+    "n_partial": 1,
+    "n_within_tolerance": 1,
+    "n_recurring_pairs": 1,
+    "n_long_docs": 0
+  },
+  "docs": [
+    {
+      "file": "purchase_orders/po_0008.pdf",
+      "doc_type": "purchase_order",
+      "fields": {
+        "number": "PO-20003",
+        "vendor": "Aldersgate Safety Equipment, LLC",
+        "date": "2026-05-08",
+        "po_number": null
+      },
+      "lines": [
+        {
+          "sku": "SAF-1203",
+          "qty": 40,
+          "unit_price": 9.5,
+          "amount": 380.0
+        },
+        {
+          "sku": "SAF-1263",
+          "qty": 40,
+          "unit_price": 119.0,
+          "amount": 4760.0
+        }
+      ],
+      "template": "PO"
+    },
+    {
+      "file": "purchase_orders/po_0001.pdf",
+      "doc_type": "purchase_order",
+      "fields": {
+        "number": "PO-20005",
+        "vendor": "Meridian Lubricants Ltd.",
+        "date": "2026-03-15",
+        "po_number": null
+      },
+      "lines": [
+        {
+          "sku": "LUB-1138",
+          "qty": 10,
+          "unit_price": 119.0,
+          "amount": 1190.0
+        },
+        {
+          "sku": "LUB-1064",
+          "qty": 20,
+          "unit_price": 64.9,
+          "amount": 1298.0
+        },
+        {
+          "sku": "LUB-1278",
+          "qty": 10,
+          "unit_price": 5.85,
+          "amount": 58.5
+        }
+      ],
+      "template": "PO"
+    },
+    {
+      "file": "purchase_orders/po_0010.pdf",
+      "doc_type": "purchase_order",
+      "fields": {
+        "number": "PO-20011",
+        "vendor": "Pinecrest Office Products",
+        "date": "2026-06-15",
+        "po_number": null
+      },
+      "lines": [
+        {
+          "sku": "OFC-1157",
+          "qty": 25,
+          "unit_price": 245.5,
+          "amount": 6137.5
+        },
+        {
+          "sku": "OFC-1044",
+          "qty": 60,
+          "unit_price": 64.9,
+          "amount": 3894.0
+        },
+        {
+          "sku": "OFC-1137",
+          "qty": 40,
+          "unit_price": 119.0,
+          "amount": 4760.0
+        }
+      ],
+      "template": "PO"
+    },
+    {
+      "file": "purchase_orders/po_0006.pdf",
+      "doc_type": "purchase_order",
+      "fields": {
+        "number": "PO-20017",
+        "vendor": "Tidewater Fastener Co.",
+        "date": "2026-06-12",
+        "po_number": null
+      },
+      "lines": [
+        {
+          "sku": "FST-1025",
+          "qty": 12,
+          "unit_price": 245.5,
+          "amount": 2946.0
+        },
+        {
+          "sku": "FST-1210",
+          "qty": 20,
+          "unit_price": 3.4,
+          "amount": 68.0
+        }
+      ],
+      "template": "PO"
+    },
+    {
+      "file": "purchase_orders/po_0015.pdf",
+      "doc_type": "purchase_order",
+      "fields": {
+        "number": "PO-20024",
+        "vendor": "Pinecrest Office Products",
+        "date": "2026-03-18",
+        "po_number": null
+      },
+      "lines": [
+        {
+          "sku": "OFC-1030",
+          "qty": 12,
+          "unit_price": 22.75,
+          "amount": 273.0
+        },
+        {
+          "sku": "OFC-1226",
+          "qty": 10,
+          "unit_price": 14.2,
+          "amount": 142.0
+        }
+      ],
+      "template": "PO"
+    },
+    {
+      "file": "purchase_orders/po_0011.pdf",
+      "doc_type": "purchase_order",
+      "fields": {
+        "number": "PO-20030",
+        "vendor": "Meridian Lubricants Ltd.",
+        "date": "2026-04-06",
+        "po_number": null
+      },
+      "lines": [
+        {
+          "sku": "LUB-1138",
+          "qty": 40,
+          "unit_price": 119.0,
+          "amount": 4760.0
+        },
+        {
+          "sku": "LUB-1234",
+          "qty": 12,
+          "unit_price": 3.4,
+          "amount": 40.8
+        }
+      ],
+      "template": "PO"
+    },
+    {
+      "file": "purchase_orders/po_0009.pdf",
+      "doc_type": "purchase_order",
+      "fields": {
+        "number": "PO-20034",
+        "vendor": "Cobalt Logistics Services",
+        "date": "2026-03-27",
+        "po_number": null
+      },
+      "lines": [
+        {
+          "sku": "LOG-1209",
+          "qty": 60,
+          "unit_price": 5.85,
+          "amount": 351.0
+        },
+        {
+          "sku": "LOG-1148",
+          "qty": 60,
+          "unit_price": 64.9,
+          "amount": 3894.0
+        }
+      ],
+      "template": "PO"
+    },
+    {
+      "file": "purchase_orders/po_0002.pdf",
+      "doc_type": "purchase_order",
+      "fields": {
+        "number": "PO-20035",
+        "vendor": "Cobalt Logistics Services",
+        "date": "2026-04-19",
+        "po_number": null
+      },
+      "lines": [
+        {
+          "sku": "LOG-1020",
+          "qty": 60,
+          "unit_price": 14.2,
+          "amount": 852.0
+        },
+        {
+          "sku": "LOG-1120",
+          "qty": 20,
+          "unit_price": 38.0,
+          "amount": 760.0
+        },
+        {
+          "sku": "LOG-1148",
+          "qty": 40,
+          "unit_price": 64.9,
+          "amount": 2596.0
+        },
+        {
+          "sku": "LOG-1209",
+          "qty": 20,
+          "unit_price": 5.85,
+          "amount": 117.0
+        }
+      ],
+      "template": "PO"
+    },
+    {
+      "file": "purchase_orders/po_0013.pdf",
+      "doc_type": "purchase_order",
+      "fields": {
+        "number": "PO-20042",
+        "vendor": "Summit Hydraulic Parts Corp.",
+        "date": "2026-08-08",
+        "po_number": null
+      },
+      "lines": [
+        {
+          "sku": "HYD-1006",
+          "qty": 2,
+          "unit_price": 119.0,
+          "amount": 238.0
+        },
+        {
+          "sku": "HYD-1097",
+          "qty": 40,
+          "unit_price": 9.5,
+          "amount": 380.0
+        },
+        {
+          "sku": "HYD-1151",
+          "qty": 20,
+          "unit_price": 64.9,
+          "amount": 1298.0
+        },
+        {
+          "sku": "HYD-1286",
+          "qty": 60,
+          "unit_price": 22.75,
+          "amount": 1365.0
+        }
+      ],
+      "template": "PO"
+    },
+    {
+      "file": "purchase_orders/po_0007.pdf",
+      "doc_type": "purchase_order",
+      "fields": {
+        "number": "PO-20047",
+        "vendor": "Brightline Packaging LLC",
+        "date": "2026-03-22",
+        "po_number": null
+      },
+      "lines": [
+        {
+          "sku": "PKG-1000",
+          "qty": 20,
+          "unit_price": 119.0,
+          "amount": 2380.0
+        },
+        {
+          "sku": "PKG-1047",
+          "qty": 6,
+          "unit_price": 119.0,
+          "amount": 714.0
+        },
+        {
+          "sku": "PKG-1168",
+          "qty": 40,
+          "unit_price": 22.75,
+          "amount": 910.0
+        }
+      ],
+      "template": "PO"
+    },
+    {
+      "file": "purchase_orders/po_0014.pdf",
+      "doc_type": "purchase_order",
+      "fields": {
+        "number": "PO-20052",
+        "vendor": "Redwood Janitorial Supply",
+        "date": "2026-03-30",
+        "po_number": null
+      },
+      "lines": [
+        {
+          "sku": "JAN-1067",
+          "qty": 60,
+          "unit_price": 3.4,
+          "amount": 204.0
+        },
+        {
+          "sku": "JAN-1224",
+          "qty": 60,
+          "unit_price": 5.85,
+          "amount": 351.0
+        },
+        {
+          "sku": "JAN-1273",
+          "qty": 12,
+          "unit_price": 245.5,
+          "amount": 2946.0
+        },
+        {
+          "sku": "JAN-1126",
+          "qty": 60,
+          "unit_price": 5.85,
+          "amount": 351.0
+        }
+      ],
+      "template": "PO"
+    },
+    {
+      "file": "purchase_orders/po_0004.pdf",
+      "doc_type": "purchase_order",
+      "fields": {
+        "number": "PO-20057",
+        "vendor": "Summit Hydraulic Parts Corp.",
+        "date": "2026-01-07",
+        "po_number": null
+      },
+      "lines": [
+        {
+          "sku": "HYD-1097",
+          "qty": 10,
+          "unit_price": 9.5,
+          "amount": 95.0
+        },
+        {
+          "sku": "HYD-1151",
+          "qty": 25,
+          "unit_price": 64.9,
+          "amount": 1622.5
+        },
+        {
+          "sku": "HYD-1222",
+          "qty": 60,
+          "unit_price": 22.75,
+          "amount": 1365.0
+        },
+        {
+          "sku": "HYD-1286",
+          "qty": 4,
+          "unit_price": 22.75,
+          "amount": 91.0
+        },
+        {
+          "sku": "HYD-1124",
+          "qty": 60,
+          "unit_price": 64.9,
+          "amount": 3894.0
+        }
+      ],
+      "template": "PO"
+    },
+    {
+      "file": "purchase_orders/po_0005.pdf",
+      "doc_type": "purchase_order",
+      "fields": {
+        "number": "PO-20058",
+        "vendor": "Redwood Janitorial Supply",
+        "date": "2026-03-31",
+        "po_number": null
+      },
+      "lines": [
+        {
+          "sku": "JAN-1273",
+          "qty": 4,
+          "unit_price": 245.5,
+          "amount": 982.0
+        }
+      ],
+      "template": "PO"
+    },
+    {
+      "file": "purchase_orders/po_0012.pdf",
+      "doc_type": "purchase_order",
+      "fields": {
+        "number": "PO-20065",
+        "vendor": "Summit Hydraulic Parts Corp.",
+        "date": "2026-08-15",
+        "po_number": null
+      },
+      "lines": [
+        {
+          "sku": "HYD-1286",
+          "qty": 6,
+          "unit_price": 22.75,
+          "amount": 136.5
+        },
+        {
+          "sku": "HYD-1124",
+          "qty": 20,
+          "unit_price": 64.9,
+          "amount": 1298.0
+        }
+      ],
+      "template": "PO"
+    },
+    {
+      "file": "purchase_orders/po_0003.pdf",
+      "doc_type": "purchase_order",
+      "fields": {
+        "number": "PO-20066",
+        "vendor": "Summit Hydraulic Parts Corp.",
+        "date": "2026-05-01",
+        "po_number": null
+      },
+      "lines": [
+        {
+          "sku": "HYD-1006",
+          "qty": 10,
+          "unit_price": 119.0,
+          "amount": 1190.0
+        },
+        {
+          "sku": "HYD-1286",
+          "qty": 6,
+          "unit_price": 22.75,
+          "amount": 136.5
+        }
+      ],
+      "template": "PO"
+    },
+    {
+      "file": "purchase_orders/po_0016.pdf",
+      "doc_type": "purchase_order",
+      "fields": {
+        "number": "PO-20069",
+        "vendor": "Summit Hydraulic Parts Corp.",
+        "date": "2026-06-02",
+        "po_number": null
+      },
+      "lines": [
+        {
+          "sku": "HYD-1006",
+          "qty": 10,
+          "unit_price": 119.0,
+          "amount": 1190.0
+        },
+        {
+          "sku": "HYD-1286",
+          "qty": 6,
+          "unit_price": 22.75,
+          "amount": 136.5
+        }
+      ],
+      "template": "PO"
+    },
+    {
+      "file": "receipts/receipt_0017.pdf",
+      "doc_type": "goods_receipt",
+      "fields": {
+        "number": "GR-5004",
+        "vendor": "Aldersgate Safety Equipment, LLC",
+        "date": "2026-05-21",
+        "po_number": "PO-20003"
+      },
+      "lines": [
+        {
+          "sku": "SAF-1203",
+          "qty": 40
+        },
+        {
+          "sku": "SAF-1263",
+          "qty": 40
+        }
+      ],
+      "template": "GR"
+    },
+    {
+      "file": "receipts/receipt_0008.pdf",
+      "doc_type": "goods_receipt",
+      "fields": {
+        "number": "GR-5008",
+        "vendor": "Meridian Lubricants Ltd.",
+        "date": "2026-03-23",
+        "po_number": "PO-20005"
+      },
+      "lines": [
+        {
+          "sku": "LUB-1138",
+          "qty": 10
+        },
+        {
+          "sku": "LUB-1064",
+          "qty": 20
+        },
+        {
+          "sku": "LUB-1278",
+          "qty": 10
+        }
+      ],
+      "template": "GR"
+    },
+    {
+      "file": "receipts/receipt_0013.pdf",
+      "doc_type": "goods_receipt",
+      "fields": {
+        "number": "GR-5013",
+        "vendor": "Pinecrest Office Products",
+        "date": "2026-06-25",
+        "po_number": "PO-20011"
+      },
+      "lines": [
+        {
+          "sku": "OFC-1157",
+          "qty": 25
+        },
+        {
+          "sku": "OFC-1044",
+          "qty": 60
+        },
+        {
+          "sku": "OFC-1137",
+          "qty": 40
+        }
+      ],
+      "template": "GR"
+    },
+    {
+      "file": "receipts/receipt_0011.pdf",
+      "doc_type": "goods_receipt",
+      "fields": {
+        "number": "GR-5018",
+        "vendor": "Tidewater Fastener Co.",
+        "date": "2026-06-15",
+        "po_number": "PO-20017"
+      },
+      "lines": [
+        {
+          "sku": "FST-1025",
+          "qty": 12
+        },
+        {
+          "sku": "FST-1210",
+          "qty": 20
+        }
+      ],
+      "template": "GR"
+    },
+    {
+      "file": "receipts/receipt_0016.pdf",
+      "doc_type": "goods_receipt",
+      "fields": {
+        "number": "GR-5019",
+        "vendor": "Pinecrest Office Products",
+        "date": "2026-03-31",
+        "po_number": "PO-20024"
+      },
+      "lines": [
+        {
+          "sku": "OFC-1030",
+          "qty": 6
+        },
+        {
+          "sku": "OFC-1226",
+          "qty": 5
+        }
+      ],
+      "template": "GR"
+    },
+    {
+      "file": "receipts/receipt_0014.pdf",
+      "doc_type": "goods_receipt",
+      "fields": {
+        "number": "GR-5023",
+        "vendor": "Pinecrest Office Products",
+        "date": "2026-04-06",
+        "po_number": "PO-20024"
+      },
+      "lines": [
+        {
+          "sku": "OFC-1030",
+          "qty": 6
+        },
+        {
+          "sku": "OFC-1226",
+          "qty": 5
+        }
+      ],
+      "template": "GR"
+    },
+    {
+      "file": "receipts/receipt_0002.pdf",
+      "doc_type": "goods_receipt",
+      "fields": {
+        "number": "GR-5027",
+        "vendor": "Meridian Lubricants Ltd.",
+        "date": "2026-04-17",
+        "po_number": "PO-20030"
+      },
+      "lines": [
+        {
+          "sku": "LUB-1138",
+          "qty": 31
+        },
+        {
+          "sku": "LUB-1234",
+          "qty": 12
+        }
+      ],
+      "template": "GR"
+    },
+    {
+      "file": "receipts/receipt_0015.pdf",
+      "doc_type": "goods_receipt",
+      "fields": {
+        "number": "GR-5031",
+        "vendor": "Cobalt Logistics Services",
+        "date": "2026-04-01",
+        "po_number": "PO-20034"
+      },
+      "lines": [
+        {
+          "sku": "LOG-1209",
+          "qty": 60
+        },
+        {
+          "sku": "LOG-1148",
+          "qty": 60
+        }
+      ],
+      "template": "GR"
+    },
+    {
+      "file": "receipts/receipt_0004.pdf",
+      "doc_type": "goods_receipt",
+      "fields": {
+        "number": "GR-5032",
+        "vendor": "Cobalt Logistics Services",
+        "date": "2026-04-26",
+        "po_number": "PO-20035"
+      },
+      "lines": [
+        {
+          "sku": "LOG-1020",
+          "qty": 60
+        },
+        {
+          "sku": "LOG-1120",
+          "qty": 20
+        },
+        {
+          "sku": "LOG-1148",
+          "qty": 40
+        },
+        {
+          "sku": "LOG-1209",
+          "qty": 20
+        }
+      ],
+      "template": "GR"
+    },
+    {
+      "file": "receipts/receipt_0003.pdf",
+      "doc_type": "goods_receipt",
+      "fields": {
+        "number": "GR-5035",
+        "vendor": "Summit Hydraulic Parts Corp.",
+        "date": "2026-08-18",
+        "po_number": "PO-20042"
+      },
+      "lines": [
+        {
+          "sku": "HYD-1006",
+          "qty": 2
+        },
+        {
+          "sku": "HYD-1097",
+          "qty": 40
+        },
+        {
+          "sku": "HYD-1151",
+          "qty": 20
+        },
+        {
+          "sku": "HYD-1286",
+          "qty": 60
+        }
+      ],
+      "template": "GR"
+    },
+    {
+      "file": "receipts/receipt_0009.pdf",
+      "doc_type": "goods_receipt",
+      "fields": {
+        "number": "GR-5040",
+        "vendor": "Brightline Packaging LLC",
+        "date": "2026-04-04",
+        "po_number": "PO-20047"
+      },
+      "lines": [
+        {
+          "sku": "PKG-1000",
+          "qty": 20
+        },
+        {
+          "sku": "PKG-1047",
+          "qty": 6
+        },
+        {
+          "sku": "PKG-1168",
+          "qty": 40
+        }
+      ],
+      "template": "GR"
+    },
+    {
+      "file": "receipts/receipt_0006.pdf",
+      "doc_type": "goods_receipt",
+      "fields": {
+        "number": "GR-5045",
+        "vendor": "Redwood Janitorial Supply",
+        "date": "2026-04-10",
+        "po_number": "PO-20052"
+      },
+      "lines": [
+        {
+          "sku": "JAN-1067",
+          "qty": 60
+        },
+        {
+          "sku": "JAN-1224",
+          "qty": 60
+        },
+        {
+          "sku": "JAN-1273",
+          "qty": 12
+        },
+        {
+          "sku": "JAN-1126",
+          "qty": 60
+        }
+      ],
+      "template": "GR"
+    },
+    {
+      "file": "receipts/receipt_0005.pdf",
+      "doc_type": "goods_receipt",
+      "fields": {
+        "number": "GR-5046",
+        "vendor": "Summit Hydraulic Parts Corp.",
+        "date": "2026-01-18",
+        "po_number": "PO-20057"
+      },
+      "lines": [
+        {
+          "sku": "HYD-1097",
+          "qty": 10
+        },
+        {
+          "sku": "HYD-1151",
+          "qty": 25
+        },
+        {
+          "sku": "HYD-1222",
+          "qty": 60
+        },
+        {
+          "sku": "HYD-1286",
+          "qty": 4
+        },
+        {
+          "sku": "HYD-1124",
+          "qty": 60
+        }
+      ],
+      "template": "GR"
+    },
+    {
+      "file": "receipts/receipt_0012.pdf",
+      "doc_type": "goods_receipt",
+      "fields": {
+        "number": "GR-5051",
+        "vendor": "Redwood Janitorial Supply",
+        "date": "2026-04-10",
+        "po_number": "PO-20058"
+      },
+      "lines": [
+        {
+          "sku": "JAN-1273",
+          "qty": 4
+        }
+      ],
+      "template": "GR"
+    },
+    {
+      "file": "receipts/receipt_0001.pdf",
+      "doc_type": "goods_receipt",
+      "fields": {
+        "number": "GR-5052",
+        "vendor": "Summit Hydraulic Parts Corp.",
+        "date": "2026-08-21",
+        "po_number": "PO-20065"
+      },
+      "lines": [
+        {
+          "sku": "HYD-1286",
+          "qty": 6
+        },
+        {
+          "sku": "HYD-1124",
+          "qty": 20
+        }
+      ],
+      "template": "GR"
+    },
+    {
+      "file": "receipts/receipt_0007.pdf",
+      "doc_type": "goods_receipt",
+      "fields": {
+        "number": "GR-5055",
+        "vendor": "Summit Hydraulic Parts Corp.",
+        "date": "2026-05-07",
+        "po_number": "PO-20066"
+      },
+      "lines": [
+        {
+          "sku": "HYD-1006",
+          "qty": 10
+        },
+        {
+          "sku": "HYD-1286",
+          "qty": 6
+        }
+      ],
+      "template": "GR"
+    },
+    {
+      "file": "receipts/receipt_0010.pdf",
+      "doc_type": "goods_receipt",
+      "fields": {
+        "number": "GR-5059",
+        "vendor": "Summit Hydraulic Parts Corp.",
+        "date": "2026-06-16",
+        "po_number": "PO-20069"
+      },
+      "lines": [
+        {
+          "sku": "HYD-1006",
+          "qty": 10
+        },
+        {
+          "sku": "HYD-1286",
+          "qty": 6
+        }
+      ],
+      "template": "GR"
+    },
+    {
+      "file": "invoices/invoice_0006.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "SAF/12492",
+        "vendor": "Aldersgate Safety Equipment, LLC",
+        "date": "2026-05-26",
+        "po_number": "PO-20003",
+        "total": 5499.8
+      },
+      "lines": [
+        {
+          "sku": "SAF-1203",
+          "qty": 40,
+          "unit_price": 9.5,
+          "amount": 380.0
+        },
+        {
+          "sku": "SAF-1263",
+          "qty": 40,
+          "unit_price": 119.0,
+          "amount": 4760.0
+        }
+      ],
+      "template": "C"
+    },
+    {
+      "file": "invoices/invoice_0021.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "13112-LUB",
+        "vendor": "Meridian Lubricants Ltd.",
+        "date": "2026-03-24",
+        "po_number": "PO-20005",
+        "total": 2756.59
+      },
+      "lines": [
+        {
+          "sku": "LUB-1138",
+          "qty": 10,
+          "unit_price": 119.0,
+          "amount": 1190.0
+        },
+        {
+          "sku": "LUB-1064",
+          "qty": 20,
+          "unit_price": 64.9,
+          "amount": 1298.0
+        },
+        {
+          "sku": "LUB-1278",
+          "qty": 10,
+          "unit_price": 5.85,
+          "amount": 58.5
+        }
+      ],
+      "template": "B"
+    },
+    {
+      "file": "invoices/invoice_0018.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "13121-LUB",
+        "vendor": "Meridian Lubricants Ltd.",
+        "date": "2026-03-27",
+        "po_number": "PO-20005",
+        "total": 2756.59
+      },
+      "lines": [
+        {
+          "sku": "LUB-1138",
+          "qty": 10,
+          "unit_price": 119.0,
+          "amount": 1190.0
+        },
+        {
+          "sku": "LUB-1064",
+          "qty": 20,
+          "unit_price": 64.9,
+          "amount": 1298.0
+        },
+        {
+          "sku": "LUB-1278",
+          "qty": 10,
+          "unit_price": 5.85,
+          "amount": 58.5
+        }
+      ],
+      "template": "B"
+    },
+    {
+      "file": "invoices/invoice_0001.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "12179-OFC",
+        "vendor": "Pinecrest Office Products",
+        "date": "2026-07-01",
+        "po_number": "PO-20011",
+        "total": 16011.8
+      },
+      "lines": [
+        {
+          "sku": "OFC-1157",
+          "qty": 25,
+          "unit_price": 245.5,
+          "amount": 6137.5
+        },
+        {
+          "sku": "OFC-1044",
+          "qty": 60,
+          "unit_price": 64.9,
+          "amount": 3894.0
+        },
+        {
+          "sku": "OFC-1137",
+          "qty": 40,
+          "unit_price": 119.0,
+          "amount": 4760.0
+        }
+      ],
+      "template": "B"
+    },
+    {
+      "file": "invoices/invoice_0005.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "INV-10007",
+        "vendor": "Tidewater Fastener Co.",
+        "date": "2026-06-18",
+        "po_number": "PO-20017",
+        "total": 3224.98
+      },
+      "lines": [
+        {
+          "sku": "FST-1025",
+          "qty": 12,
+          "unit_price": 245.5,
+          "amount": 2946.0
+        },
+        {
+          "sku": "FST-1210",
+          "qty": 20,
+          "unit_price": 3.4,
+          "amount": 68.0
+        }
+      ],
+      "template": "A"
+    },
+    {
+      "file": "invoices/invoice_0010.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "12188-OFC",
+        "vendor": "Pinecrest Office Products",
+        "date": "2026-04-01",
+        "po_number": "PO-20024",
+        "total": 224.62
+      },
+      "lines": [
+        {
+          "sku": "OFC-1030",
+          "qty": 6,
+          "unit_price": 22.75,
+          "amount": 136.5
+        },
+        {
+          "sku": "OFC-1226",
+          "qty": 5,
+          "unit_price": 14.2,
+          "amount": 71.0
+        }
+      ],
+      "template": "B"
+    },
+    {
+      "file": "invoices/invoice_0013.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "12190-OFC",
+        "vendor": "Pinecrest Office Products",
+        "date": "2026-04-09",
+        "po_number": "PO-20024",
+        "total": 224.62
+      },
+      "lines": [
+        {
+          "sku": "OFC-1030",
+          "qty": 6,
+          "unit_price": 22.75,
+          "amount": 136.5
+        },
+        {
+          "sku": "OFC-1226",
+          "qty": 5,
+          "unit_price": 14.2,
+          "amount": 71.0
+        }
+      ],
+      "template": "B"
+    },
+    {
+      "file": "invoices/invoice_0019.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "13115-LUB",
+        "vendor": "Meridian Lubricants Ltd.",
+        "date": "2026-04-18",
+        "po_number": "PO-20030",
+        "total": 5196.87
+      },
+      "lines": [
+        {
+          "sku": "LUB-1138",
+          "qty": 40,
+          "unit_price": 119.0,
+          "amount": 4760.0
+        },
+        {
+          "sku": "LUB-1234",
+          "qty": 12,
+          "unit_price": 3.4,
+          "amount": 40.8
+        }
+      ],
+      "template": "B"
+    },
+    {
+      "file": "invoices/invoice_0011.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "INV-10941",
+        "vendor": "Cobalt Logistics Services",
+        "date": "2026-04-09",
+        "po_number": "PO-20034",
+        "total": 5266.33
+      },
+      "lines": [
+        {
+          "sku": "LOG-1209",
+          "qty": 60,
+          "unit_price": 6.42,
+          "amount": 385.2
+        },
+        {
+          "sku": "LOG-1148",
+          "qty": 60,
+          "unit_price": 75.61,
+          "amount": 4536.6
+        }
+      ],
+      "template": "A"
+    },
+    {
+      "file": "invoices/invoice_0007.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "INV-10947",
+        "vendor": "Cobalt Logistics Services",
+        "date": "2026-05-05",
+        "po_number": "PO-20035",
+        "total": 4632.24
+      },
+      "lines": [
+        {
+          "sku": "LOG-1020",
+          "qty": 60,
+          "unit_price": 14.26,
+          "amount": 855.6
+        },
+        {
+          "sku": "LOG-1120",
+          "qty": 20,
+          "unit_price": 38.0,
+          "amount": 760.0
+        },
+        {
+          "sku": "LOG-1148",
+          "qty": 40,
+          "unit_price": 64.9,
+          "amount": 2596.0
+        },
+        {
+          "sku": "LOG-1209",
+          "qty": 20,
+          "unit_price": 5.88,
+          "amount": 117.6
+        }
+      ],
+      "template": "A"
+    },
+    {
+      "file": "invoices/invoice_0014.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "11248-HYD",
+        "vendor": "Summit Hydraulic Parts Corp.",
+        "date": "2026-08-19",
+        "po_number": "PO-20042",
+        "total": 3551.68
+      },
+      "lines": [
+        {
+          "sku": "HYD-1006",
+          "qty": 2,
+          "unit_price": 119.0,
+          "amount": 238.0
+        },
+        {
+          "sku": "HYD-1097",
+          "qty": 40,
+          "unit_price": 9.5,
+          "amount": 380.0
+        },
+        {
+          "sku": "HYD-1151",
+          "qty": 20,
+          "unit_price": 64.9,
+          "amount": 1298.0
+        },
+        {
+          "sku": "HYD-1286",
+          "qty": 60,
+          "unit_price": 22.75,
+          "amount": 1365.0
+        }
+      ],
+      "template": "B"
+    },
+    {
+      "file": "invoices/invoice_0008.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "10319-PKG",
+        "vendor": "Brightline Packaging LLC",
+        "date": "2026-04-12",
+        "po_number": "PO-20047",
+        "total": 4334.33
+      },
+      "lines": [
+        {
+          "sku": "PKG-1000",
+          "qty": 20,
+          "unit_price": 119.0,
+          "amount": 2380.0
+        },
+        {
+          "sku": "PKG-1047",
+          "qty": 6,
+          "unit_price": 119.0,
+          "amount": 714.0
+        },
+        {
+          "sku": "PKG-1168",
+          "qty": 40,
+          "unit_price": 22.75,
+          "amount": 910.0
+        }
+      ],
+      "template": "B"
+    },
+    {
+      "file": "invoices/invoice_0002.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "INV-12804",
+        "vendor": "Redwood Janitorial Supply",
+        "date": "2026-04-15",
+        "po_number": "PO-20052",
+        "total": 3852.0
+      },
+      "lines": [
+        {
+          "sku": "JAN-1067",
+          "qty": 60,
+          "unit_price": 3.4,
+          "amount": 204.0
+        },
+        {
+          "sku": "JAN-1224",
+          "qty": 60,
+          "unit_price": 5.85,
+          "amount": 351.0
+        },
+        {
+          "sku": "JAN-1273",
+          "qty": 12,
+          "unit_price": 245.5,
+          "amount": 2946.0
+        },
+        {
+          "sku": "JAN-1126",
+          "qty": 60,
+          "unit_price": 5.85,
+          "amount": 351.0
+        }
+      ],
+      "template": "A"
+    },
+    {
+      "file": "invoices/invoice_0017.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "RINV-12804",
+        "vendor": "Redwood Janitorial Supply",
+        "date": "2026-04-20",
+        "po_number": "PO-20052",
+        "total": 3852.0
+      },
+      "lines": [
+        {
+          "sku": "JAN-1067",
+          "qty": 60,
+          "unit_price": 3.4,
+          "amount": 204.0
+        },
+        {
+          "sku": "JAN-1224",
+          "qty": 60,
+          "unit_price": 5.85,
+          "amount": 351.0
+        },
+        {
+          "sku": "JAN-1273",
+          "qty": 12,
+          "unit_price": 245.5,
+          "amount": 2946.0
+        },
+        {
+          "sku": "JAN-1126",
+          "qty": 60,
+          "unit_price": 5.85,
+          "amount": 351.0
+        }
+      ],
+      "template": "A"
+    },
+    {
+      "file": "invoices/invoice_0016.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "11257-HYD",
+        "vendor": "Summit Hydraulic Parts Corp.",
+        "date": "2026-01-25",
+        "po_number": "PO-20057",
+        "total": 7662.48
+      },
+      "lines": [
+        {
+          "sku": "HYD-1097",
+          "qty": 10,
+          "unit_price": 10.6,
+          "amount": 106.0
+        },
+        {
+          "sku": "HYD-1151",
+          "qty": 25,
+          "unit_price": 64.9,
+          "amount": 1622.5
+        },
+        {
+          "sku": "HYD-1222",
+          "qty": 60,
+          "unit_price": 22.75,
+          "amount": 1365.0
+        },
+        {
+          "sku": "HYD-1286",
+          "qty": 4,
+          "unit_price": 22.75,
+          "amount": 91.0
+        },
+        {
+          "sku": "HYD-1124",
+          "qty": 60,
+          "unit_price": 64.9,
+          "amount": 3894.0
+        }
+      ],
+      "template": "B"
+    },
+    {
+      "file": "invoices/invoice_0004.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "INV-12811",
+        "vendor": "Redwood Janitorial Supply",
+        "date": "2026-04-17",
+        "po_number": "PO-20058",
+        "total": 982.0
+      },
+      "lines": [
+        {
+          "sku": "JAN-1273",
+          "qty": 4,
+          "unit_price": 245.5,
+          "amount": 982.0
+        }
+      ],
+      "template": "A"
+    },
+    {
+      "file": "invoices/invoice_0020.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "11258-HYD",
+        "vendor": "Summit Hydraulic Parts Corp.",
+        "date": "2026-08-28",
+        "po_number": "PO-20065",
+        "total": 2114.88
+      },
+      "lines": [
+        {
+          "sku": "HYD-1286",
+          "qty": 6,
+          "unit_price": 22.75,
+          "amount": 136.5
+        },
+        {
+          "sku": "HYD-1124",
+          "qty": 28,
+          "unit_price": 64.9,
+          "amount": 1817.2
+        }
+      ],
+      "template": "B"
+    },
+    {
+      "file": "invoices/invoice_0012.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "11260-HYD",
+        "vendor": "Summit Hydraulic Parts Corp.",
+        "date": "2026-05-11",
+        "po_number": "PO-20066",
+        "total": 1435.94
+      },
+      "lines": [
+        {
+          "sku": "HYD-1006",
+          "qty": 10,
+          "unit_price": 119.0,
+          "amount": 1190.0
+        },
+        {
+          "sku": "HYD-1286",
+          "qty": 6,
+          "unit_price": 22.75,
+          "amount": 136.5
+        }
+      ],
+      "template": "B"
+    },
+    {
+      "file": "invoices/invoice_0003.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "11269-HYD",
+        "vendor": "Summit Hydraulic Parts Corp.",
+        "date": "2026-06-17",
+        "po_number": "PO-20069",
+        "total": 1435.94
+      },
+      "lines": [
+        {
+          "sku": "HYD-1006",
+          "qty": 10,
+          "unit_price": 119.0,
+          "amount": 1190.0
+        },
+        {
+          "sku": "HYD-1286",
+          "qty": 6,
+          "unit_price": 22.75,
+          "amount": 136.5
+        }
+      ],
+      "template": "B"
+    },
+    {
+      "file": "invoices/invoice_0009.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "INV-12820",
+        "vendor": "Redwood Janitorial Supply",
+        "date": "2026-08-12",
+        "po_number": "PO-96773",
+        "total": 159.4
+      },
+      "lines": [
+        {
+          "sku": "JAN-1126",
+          "qty": 24,
+          "unit_price": 5.85,
+          "amount": 140.4
+        },
+        {
+          "sku": "JAN-1195",
+          "qty": 2,
+          "unit_price": 9.5,
+          "amount": 19.0
+        }
+      ],
+      "template": "A"
+    },
+    {
+      "file": "invoices/invoice_0015.pdf",
+      "doc_type": "invoice",
+      "fields": {
+        "number": "INV-12829",
+        "vendor": "Redwood Janitorial Supply",
+        "date": "2026-05-22",
+        "po_number": null,
+        "total": 29.25
+      },
+      "lines": [
+        {
+          "sku": "JAN-1126",
+          "qty": 5,
+          "unit_price": 5.85,
+          "amount": 29.25
+        }
+      ],
+      "template": "A"
+    }
+  ],
+  "issues": [
+    {
+      "invoice": "invoices/invoice_0009.pdf",
+      "type": "missing_po",
+      "dollars": 159.4,
+      "detail": "invoice cites an unknown PO",
+      "original": null
+    },
+    {
+      "invoice": "invoices/invoice_0011.pdf",
+      "type": "price_overbilling",
+      "dollars": 676.8,
+      "detail": "2 line(s) billed above PO price",
+      "original": null
+    },
+    {
+      "invoice": "invoices/invoice_0015.pdf",
+      "type": "missing_po",
+      "dollars": 29.25,
+      "detail": "invoice has no PO number",
+      "original": null
+    },
+    {
+      "invoice": "invoices/invoice_0016.pdf",
+      "type": "price_overbilling",
+      "dollars": 11.0,
+      "detail": "1 line(s) billed above PO price",
+      "original": null
+    },
+    {
+      "invoice": "invoices/invoice_0017.pdf",
+      "type": "duplicate",
+      "dollars": 3852.0,
+      "detail": "re-send of INV-12804",
+      "original": "invoices/invoice_0002.pdf"
+    },
+    {
+      "invoice": "invoices/invoice_0018.pdf",
+      "type": "duplicate",
+      "dollars": 2756.59,
+      "detail": "re-send of 13112-LUB",
+      "original": "invoices/invoice_0021.pdf"
+    },
+    {
+      "invoice": "invoices/invoice_0019.pdf",
+      "type": "qty_mismatch",
+      "dollars": 1071.0,
+      "detail": "LUB-1138: 9 unit(s) billed but not received",
+      "original": null
+    },
+    {
+      "invoice": "invoices/invoice_0020.pdf",
+      "type": "qty_mismatch",
+      "dollars": 519.2,
+      "detail": "HYD-1124: invoice bills 8 more than ordered/received",
+      "original": null
+    }
+  ]
+}

@@ -19,6 +19,11 @@ It builds on the citation-first approach of Drake Talley's [DocuMind](https://gi
 | Freight brokers | Carrier invoices that bill accessorials and quantities that the delivery receipt does not support. |
 | Distributors | Hundreds of supplier invoices a week, each needing a PO and receiving match before payment. |
 
+## Production context
+
+This is an independent open-source build with no client deployment behind it. It reuses the citation-first design from [DocuMind](https://github.com/cdtalley/DocuMind). Everything in [Results](#results-synthetic-data) below comes from synthetic invoices, purchase orders and receipts.
+
+
 ## How it works
 
 ```mermaid

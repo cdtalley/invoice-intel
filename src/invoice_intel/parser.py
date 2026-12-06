@@ -53,7 +53,7 @@ _LABELS = {
     "remit to": "vendor",
 }
 
-_BLANK = {"", "n/a", "na", "none", "-", "—", "tbd", "pending"}
+_BLANK = {"", "n/a", "na", "none", "-", "—", "pending"}
 _DATE_PATTERNS = (
     (re.compile(r"\b(\d{4}-\d{2}-\d{2})\b"), "%Y-%m-%d"),
     (re.compile(r"\b(\d{1,2} [A-Z][a-z]{2} \d{4})\b"), "%d %b %Y"),

@@ -8,7 +8,18 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from site_lib import (chart_card, code, flow, hbar, page, section, stats, table, write_site)  # noqa: E402
+from site_lib import (  # noqa: E402
+    chart_card,
+    code,
+    fig_img,
+    flow,
+    hbar,
+    page,
+    section,
+    stats,
+    table,
+    write_site,
+)
 
 ROOT = Path(__file__).resolve().parent.parent
 R = json.loads((ROOT / "docs/results.json").read_text())
@@ -22,7 +33,11 @@ n_fp = sum(v["false_positives"] for v in PT.values())
 
 hero = stats(
     [
-        (f'{n_tp}/{n_inj}', f'injected issues found, {n_fp} false positives; {R["extraction"]["n_checks"]:,} field checks at {R["extraction"]["overall"]:.0%} extraction accuracy'),
+        (
+            f"{n_tp}/{n_inj}",
+            f'injected issues found, {n_fp} false positives; {R["extraction"]["n_checks"]:,} field checks at {R["extraction"]["overall"]:.0%} extraction accuracy',
+            "Synthetic set: the generator and the parser were written together.",
+        ),
         (usd(DOL["flagged_on_true_issues"]), f'flagged, all on true issues; {usd(DOL["flagged_on_false_positives"])} on false positives'),
         (f'{CIT["flags_with_citation"]}/{CIT["flags"]}', f'flags carry a citation; all {CIT["citations"]} citations verified against the page text'),
         ("0 of 12", "duplicates caught by exact invoice-number matching, which is why the detector is fuzzy"),
@@ -74,6 +89,11 @@ evidence = (
     "purchase_orders/po_0011.pdf p1 [167:217]  PO line: \"LUB-1138 Copy paper 20lb case 40 $119.00 $4,760.00\"\n"
     "receipts/receipt_0002.pdf p1 [144:176]    receipt line: \"LUB-1138 Copy paper 20lb case 31\"</code></pre>"
 )
+review_ui = fig_img(
+    "img/review_ui_citation.png",
+    "Review UI showing invoices/invoice_0019.pdf page 1 with the cited LUB-1138 line highlighted",
+    "FastAPI review UI on examples/sample_docs: open a citation and the source page text is shown with the cited span highlighted.",
+)
 
 body = ""
 body += section(
@@ -86,13 +106,16 @@ body += section(
 )
 body += section(
     "arch",
-    "How it works",
+    "Architecture",
     arch
     + "<p>Two invoices with the same lines against one PO are also what a PO received in two shipments looks like, so receipts are checked before anything is called a duplicate. "
     "Price tolerance is the larger of 2% and $0.05 by default; quantity tolerance is 0.</p>"
     + "<h3>What a flag looks like</h3>"
     + example
-    + evidence,
+    + evidence
+    + "<h3>Review UI</h3>"
+    + "<p>The architecture diagram ends in a review UI. Clicking a citation opens the page text with the cited span highlighted:</p>"
+    + review_ui,
 )
 body += section(
     "results",
@@ -139,5 +162,5 @@ html_text = page(
     desc="Three-way invoice matching and duplicate detection on PDFs with page-level citations. Synthetic documents. By Drake Talley.",
     kicker="invoice-intel / live demo",
 )
-write_site(ROOT / "site", html_text)
+write_site(ROOT / "site", html_text, copy=[ROOT / "docs/img/review_ui_citation.png"])
 print("wrote site/index.html", len(html_text), "bytes")

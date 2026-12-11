@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import html
 import shutil
+import struct
 from pathlib import Path
 
 PORTFOLIO = "https://www.draketalley.ai"
@@ -43,9 +44,14 @@ p{margin:10px 0}.sub{color:var(--muted);margin:0 0 18px;max-width:760px}
 .stat .v{font-size:30px;font-weight:650;letter-spacing:-.02em;line-height:1.1}
 .stat .k{color:var(--muted);font-size:13px;margin-top:6px}
 .stat .s{font:11px ui-monospace,Menlo,monospace;color:var(--warn);margin-top:8px}
+.stat .note{color:var(--muted);font-size:12px;margin-top:8px;line-height:1.4}
 .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px;margin:16px 0}
 .card h3{margin-top:0}
-.tbl{overflow-x:auto;margin:16px 0;border:1px solid var(--border);border-radius:10px}
+.tbl-wrap{margin:16px 0}
+.tbl-hint{display:none;font:12px ui-monospace,Menlo,monospace;color:var(--muted);margin:0 0 6px}
+.tbl-frame{position:relative}
+.tbl-frame::after{content:"";position:absolute;top:0;right:0;bottom:0;width:36px;pointer-events:none;border-radius:0 10px 10px 0;background:linear-gradient(to right,transparent,var(--bg));opacity:0}
+.tbl{overflow-x:auto;border:1px solid var(--border);border-radius:10px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
 table{border-collapse:collapse;width:100%;font-size:14px;min-width:520px}
 th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top}
 th{background:var(--card);color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
@@ -63,7 +69,7 @@ th,td{min-width:64px}
 .two{display:grid;gap:18px;grid-template-columns:1fr 1fr}
 ul.tight{padding-left:20px;margin:8px 0}ul.tight li{margin:5px 0}
 footer{border-top:1px solid var(--border);padding:28px 0 44px;color:var(--muted);font-size:14px}
-@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.stat{padding:12px}.stat .v{font-size:22px}.br{grid-template-columns:1fr 70px;gap:4px 10px}.bl{grid-column:1/-1}.desk{display:none}.mob{display:block}.two{grid-template-columns:1fr}header.hero{padding:36px 0 24px}nav .brand{display:none}h2{font-size:21px}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.stat{padding:12px}.stat .v{font-size:22px}.br{grid-template-columns:1fr 70px;gap:4px 10px}.bl{grid-column:1/-1}.desk{display:none}.mob{display:block}.two{grid-template-columns:1fr}header.hero{padding:36px 0 24px}nav .brand{display:none}h2{font-size:21px}.tbl-hint{display:block}.tbl-frame::after{opacity:1}table{min-width:640px}}
 """
 
 
@@ -71,13 +77,22 @@ def pill(text="Synthetic data"):
     return f'<span class="pill">{esc(text)}</span>'
 
 
-def stat(value, label, synthetic=True):
+def stat(value, label, synthetic=False, note=""):
     s = '<div class="s">Synthetic data</div>' if synthetic else ""
-    return f'<div class="stat"><div class="v">{esc(str(value))}</div><div class="k">{label}</div>{s}</div>'
+    n = f'<div class="note">{note}</div>' if note else ""
+    return f'<div class="stat"><div class="v">{esc(str(value))}</div><div class="k">{label}</div>{n}{s}</div>'
 
 
-def stats(items, synthetic=True):
-    return '<div class="grid">' + "".join(stat(v, k, synthetic) for v, k in items) + "</div>"
+def stats(items, synthetic=False):
+    parts = []
+    for it in items:
+        if len(it) == 3:
+            value, label, note = it
+            parts.append(stat(value, label, synthetic, note=note))
+        else:
+            value, label = it
+            parts.append(stat(value, label, synthetic))
+    return '<div class="grid">' + "".join(parts) + "</div>"
 
 
 def table(headers, rows, numeric=()):
@@ -87,17 +102,24 @@ def table(headers, rows, numeric=()):
         body += "<tr>" + "".join(
             f'<td class="{"n" if i in numeric else ""}">{c}</td>' for i, c in enumerate(r)
         ) + "</tr>"
-    return f'<div class="tbl"><table><thead><tr>{th}</tr></thead><tbody>{body}</tbody></table></div>'
+    return (
+        '<div class="tbl-wrap">'
+        '<div class="tbl-hint" aria-hidden="true">Swipe to see more columns</div>'
+        '<div class="tbl-frame"><div class="tbl">'
+        f"<table><thead><tr>{th}</tr></thead><tbody>{body}</tbody></table>"
+        "</div></div></div>"
+    )
 
 
 def code(text):
     return f"<pre><code>{esc(text)}</code></pre>"
 
 
-def fig_img(src, alt, caption):
+def fig_img(src, alt, caption, synthetic=False):
+    p = f" {pill()}" if synthetic else ""
     return (
         f'<figure><div class="fig"><img src="{esc(src)}" alt="{esc(alt)}"></div>'
-        f"<figcaption>{caption} {pill()}</figcaption></figure>"
+        f"<figcaption>{caption}{p}</figcaption></figure>"
     )
 
 
@@ -119,7 +141,7 @@ def hbar(items, vmax=None, title="", unit="", fmt="{:g}", label_w=None, width=No
 
 def chart_card(title, svg, caption=""):
     cap = f'<p class="sub" style="margin:10px 0 0">{caption}</p>' if caption else ""
-    return f'<div class="card"><h3>{title}{pill()}</h3>{svg}{cap}</div>'
+    return f'<div class="card"><h3>{title}</h3>{svg}{cap}</div>'
 
 
 def flow(nodes, edges, cols=3, node_w=210, node_h=70, gx=56, gy=46, mobile_order=None):
@@ -204,6 +226,7 @@ def page(*, repo, title, tagline, lede, sections, desc, kicker=None, extra_links
 <meta name="description" content="{esc(desc)}">
 <meta name="theme-color" content="#05070c">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <style>{CSS}</style></head>
 <body>
 <nav><div class="wrap"><a class="brand" href="{PORTFOLIO}">{AUTHOR}</a>
@@ -219,7 +242,6 @@ def page(*, repo, title, tagline, lede, sections, desc, kicker=None, extra_links
 </div></main>
 <footer><div class="wrap">Built by {AUTHOR}. Every result on this page comes from running the code in
 <a href="{gh}">{repo}</a> on <strong>synthetic data</strong>; no client data is involved.
-This page is generated at deploy time by <code>scripts/build_site.py</code> from the committed output in <code>docs/</code>.
 &middot; <a href="{PORTFOLIO}">draketalley.ai</a></div></footer>
 </body></html>"""
 
@@ -230,9 +252,60 @@ def section(id_, heading, body, sub="", synthetic=False):
     return f'<section id="{id_}"><h2>{heading}{p}</h2>{s}{body}</section>'
 
 
+def write_favicon(path: Path) -> None:
+    """Write a 32x32 ICO: accent tile with a light mark, no external deps."""
+    size = 32
+    # BGRA rows, bottom-up, then AND mask (1 bit/pixel, 32-bit aligned)
+    pixels = bytearray()
+    for y in range(size - 1, -1, -1):
+        for x in range(size):
+            # Rounded square of accent blue with a vertical bar (suggests a document mark)
+            in_tile = 2 <= x <= 29 and 2 <= y <= 29
+            in_bar = 14 <= x <= 17 and 8 <= y <= 23
+            if in_bar:
+                b, g, r, a = 233, 238, 248, 255  # --fg
+            elif in_tile:
+                b, g, r, a = 255, 155, 109, 255  # --accent as BGR
+            else:
+                b, g, r, a = 0, 0, 0, 0
+            pixels.extend((b, g, r, a))
+    and_row = b"\x00" * 4  # 32 bits / 8 = 4 bytes per row
+    and_mask = and_row * size
+    xor = bytes(pixels)
+    dib = struct.pack(
+        "<IiiHHIIiiII",
+        40,  # BITMAPINFOHEADER size
+        size,
+        size * 2,  # height includes AND mask
+        1,  # planes
+        32,  # bit count
+        0,  # BI_RGB
+        len(xor) + len(and_mask),
+        0,
+        0,
+        0,
+        0,
+    )
+    image = dib + xor + and_mask
+    header = struct.pack("<HHH", 0, 1, 1)
+    entry = struct.pack(
+        "<BBBBHHII",
+        size if size < 256 else 0,
+        size if size < 256 else 0,
+        0,
+        0,
+        1,
+        32,
+        len(image),
+        6 + 16,
+    )
+    path.write_bytes(header + entry + image)
+
+
 def write_site(out: Path, html_text: str, copy=()):
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(html_text, encoding="utf-8")
     (out / "img").mkdir(exist_ok=True)
     for src in copy:
         shutil.copy(src, out / "img" / Path(src).name)
+    write_favicon(out / "favicon.ico")

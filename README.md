@@ -2,6 +2,8 @@
 
 **[Live demo: https://invoice-intel-five.vercel.app](https://invoice-intel-five.vercel.app)** (results from this repo's committed synthetic-data run)
 
+[![Live demo page: top of the page, desktop](docs/demo-screenshot.png)](https://invoice-intel-five.vercel.app)
+
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
@@ -12,6 +14,10 @@ Accounts-payable teams pay invoices they should not. A vendor re-sends an invoic
 `invoice-intel` reads the PDFs, runs the match, and returns a short list of flagged invoices. Every flag carries the document, the page and the exact text span it is based on, so a reviewer verifies it in seconds instead of re-deriving it.
 
 It builds on the citation-first approach of Drake Talley's [DocuMind](https://github.com/cdtalley/DocuMind): an answer is only worth showing if you can point at the text that supports it. In DocuMind that is a retrieved chunk. Here it is a character range on a PDF page, and the test suite checks that every citation really is in the page it names.
+
+## In plain language
+
+Companies sometimes pay the same supplier invoice twice, or pay more than the order said, because nobody can check every invoice against the purchase order and the delivery receipt. This project reads those PDF documents, compares all three, and lists the invoices that look wrong, with the page and exact text behind each one. On 498 synthetic documents with 48 planted problems, it flagged all 48 and flagged no correct invoice, covering $57,861.18. Because every flag points to its source text, a reviewer can confirm it in seconds before any payment goes out.
 
 ## Who it is for
 
